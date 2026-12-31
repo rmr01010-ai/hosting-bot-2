@@ -1,0 +1,12 @@
+Ruman Bot - Setup
+
+1. Copy .env.example values into your hosting provider Environment settings.
+2. Set BOT_TOKEN to a NEW token generated with BotFather (the token in the original archive was exposed).
+3. Set OWNER_ID and ADMIN_ID to your Telegram numeric user ID.
+4. Add the bot as an administrator in @video_sharing_g so getChatMember membership checks work.
+5. Set a strong unique ADMIN_PASSWORD.
+6. Deploy using the existing Docker/Render configuration.
+
+Branding links:
+Updates Channel: https://t.me/video_sharing_g
+Credits: Ruman
