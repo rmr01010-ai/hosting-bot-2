@@ -768,7 +768,7 @@ Is bot mein <b>koi premium plan nahi</b> hai.
 
 Help chahiye? Owner se contact karo 💬
 """
-    back_keyboard = InlineKeyboardMarkup(inline_keyboard=[,
+    back_keyboard = InlineKeyboardMarkup(inline_keyboard=[
         [InlineKeyboardButton(text="🏠 Main Menu", callback_data="back_to_main")]
     ])
     await callback.message.edit_text(text, reply_markup=back_keyboard, parse_mode="HTML")
@@ -2444,7 +2444,7 @@ input,textarea{background:#0b0f17;color:#e6edf3;border:1px solid #30363d;border-
 #toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);padding:10px 18px;border-radius:8px;display:none;font-size:13px;z-index:99}
 @media(max-width:760px){#side{left:-230px}#side.open{left:0}#main{margin-left:0}#top{display:flex}}
 </style></head><body>
-<div id="side"><div class="logo">🚀 Toons <span>FF Bot</span></div>
+<div id="side"><div class="logo">🚀 Ruman <span>Bot</span></div>
 <button class="nav on" data-p="over">📊 Overview</button><button class="nav" data-p="bots">🤖 Running Bots</button>
 <button class="nav" data-p="files">📁 All Files</button><button class="nav" data-p="users">👥 Users</button>
 <button class="nav" data-p="cast">📢 Broadcast</button><button class="nav" data-p="set">⚙️ Settings</button>
@@ -2502,7 +2502,7 @@ details{background:#0f1624;border:1px solid #1f2a3d;border-radius:12px;padding:1
 .cta{text-align:center;background:linear-gradient(135deg,#12315f,#0f1624);border-radius:18px;padding:34px 20px}
 footer{text-align:center;color:#6b7785;padding:28px 10px;font-size:13px;border-top:1px solid #151d2c}footer a{color:#58a6ff;text-decoration:none;margin:0 6px}
 </style></head><body>
-<nav><b>🚀 Toons <span>FF Bot</span></b><div><a href="#features">Features</a><a href="#how">How it works</a><a href="#faq">FAQ</a></div></nav>
+<nav><b>🚀 Ruman <span>Bot</span></b><div><a href="#features">Features</a><a href="#how">How it works</a><a href="#faq">FAQ</a></div></nav>
 <div class="hero"><div class="badge">🆓 100% Free &bull; Unlimited Uploads</div>
 <h1>Apne Bots ko <span>24/7</span> Host Karo<br>Seedha Telegram Se</h1>
 <p>Python (.py), Node.js (.js) ya ZIP file bhejo, dependencies khud install hongi aur bot chalu. Koi premium plan nahi, koi limit nahi.</p>
